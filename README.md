@@ -1,75 +1,52 @@
-# Nuxt Minimal Starter
+# Kanga Ajima Recondition
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+A Vue and Nuxt storefront for showcasing available reconditioned motorbikes. The goal is to help customers browse bikes, compare specifications and prices, and check store inventory.
 
-## Setup
+## Current pages
 
-Make sure to install dependencies:
+- **Home** (`/`) — introduces Kanga Ajima Recondition.
+- **Products** (`/product`) — lists available products; the current entries are placeholders.
+- **About** (`/about`) — shares the store location.
+- **Contact** (`/contact`) — contact page.
+
+Detailed bike specifications, pricing, and live inventory are planned storefront information and are not yet populated in the current product list.
+
+## Tech stack
+
+- [Nuxt 4](https://nuxt.com/)
+- [Vue 3](https://vuejs.org/)
+- [Pinia](https://pinia.vuejs.org/) with the Nuxt module
+
+## Getting started
+
+Install dependencies:
 
 ```bash
-# npm
 npm install
-
-# pnpm
-pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
 ```
 
-## Development Server
-
-Start the development server on `http://localhost:3000`:
+Start the development server at [http://localhost:3000](http://localhost:3000):
 
 ```bash
-# npm
 npm run dev
-
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
 ```
 
 ## Production
 
-Build the application for production:
+Build the application:
 
 ```bash
-# npm
 npm run build
-
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
 ```
 
-Locally preview production build:
+Preview the production build locally:
 
 ```bash
-# npm
 npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
 ```
 
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+Generate a static site:
+
+```bash
+npm run generate
+```
